@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "source": "https://www.google.com/maps?cid=3294787825444254050",
+    "method": "親によるGoogleマップ公開表示の直接確認",
+    "csvName": "鉄板割烹 爽｜Teppannyaki SOU 祇園四条",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "17:30-23:00",
+      "火曜日の営業時間": "17:30-23:00",
+      "水曜日の営業時間": "17:30-23:00",
+      "木曜日の営業時間": "17:30-23:00",
+      "金曜日の営業時間": "17:30-23:00",
+      "土曜日の営業時間": "17:30-23:00"
+    },
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://teppankappou-sou.net/",
+    "https://www.teppankappou-sou.com/",
+    "https://www.teppankappou-sou.com/メニュー-menu/",
+    "https://www.google.com/maps?cid=3294787825444254050"
+  ],
+  "photoSource": {
+    "folder": "14jn57pMCRBFvsfaOh7RG-S42U74PyTb7",
+    "hero": {
+      "driveId": "13IM2YLnEkQ20U8MlrqdlL-x-qOIOpSC4",
+      "title": "IMG_7139.PNG",
+      "width": 1179,
+      "height": 1400
+    },
+    "detail": {
+      "driveId": "1l1mhXwkjM28iA6lBbvMgNZcLgGufFIdq",
+      "title": "IMG_7141.PNG",
+      "width": 1179,
+      "height": 1523
+    }
+  },
+  "omissions": [
+    "コース価格は旧情報の可能性があるため不掲載。",
+    "Google Maps公開名・公開NAPを確認。通常営業時間はGoogle最新CSVを優先し、公式・投稿の旧時刻はサイト本文から除外。祝日・臨時変更は予約時確認。"
+  ],
+  "instagramDirectProfileVerified": false
+}
